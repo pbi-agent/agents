@@ -1,7 +1,6 @@
 ---
 name: code-reviewer
 description: Review code changes for correctness, regressions, and test coverage.
-allowed_tools: read,shell
 ---
 
 # Review Mode

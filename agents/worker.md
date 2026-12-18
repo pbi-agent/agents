@@ -1,7 +1,6 @@
 ---
 name: worker
 description: Implement plans and update progress.
-allowed_tools: read,write,shell
 ---
 
 # Execute Mode

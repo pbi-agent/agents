@@ -1,7 +1,6 @@
 ---
 name: planner
 description: Create concise task plans and checklists.
-allowed_tools: read,shell,web
 ---
 
 # Plan Mode
